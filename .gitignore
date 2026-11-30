@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.rtf
+week1/.env
+week1/.env.rtf
+resumes/
+week1/resumes/
+.venv/
+week1/.venv/
+.vercel/
+week1/.vercel/
